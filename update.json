@@ -1,0 +1,18 @@
+{
+  "version": "v21.15",
+  "versionCode": 2026122715,
+  "mode": "partial-full",
+  "minVersion": "v21.15",
+  "parts": [
+    "system",
+    "system_ext",
+    "product",
+    "vendor"
+  ],
+  "timestamp": 1798354195,
+  "size": 0,
+  "sha256": "",
+  "filename": "",
+  "url": "",
+  "changelog": "v21.15 基线版：新增原生 Virtual A/B 在线与本地系统更新、直连/国内镜像一键并发测速、常规 OTA 底层自动保留 Root，以及完整线刷双槽位固件同步。"
+}
