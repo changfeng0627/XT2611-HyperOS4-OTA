@@ -1,18 +1,23 @@
 {
-  "version": "v21.15",
-  "versionCode": 2026122715,
-  "mode": "partial-full",
+  "version": "v21.16",
+  "versionCode": 2026122820,
+  "mode": "delta",
   "minVersion": "v21.15",
   "parts": [
-    "system",
+    "vendor",
     "system_ext",
-    "product",
-    "vendor"
+    "product"
   ],
-  "timestamp": 1798354195,
-  "size": 0,
-  "sha256": "",
-  "filename": "",
-  "url": "",
-  "changelog": "v21.15 基线版：新增原生 Virtual A/B 在线与本地系统更新、直连/国内镜像一键并发测速、常规 OTA 底层自动保留 Root，以及完整线刷双槽位固件同步。"
+  "timestamp": 1798460504,
+  "size": 544105,
+  "sha256": "227cdf8997d29e050eacb617a8c586a7c035e1d050e5dab4664b342ed78ce204",
+  "filename": "XT2611_HyperOS4_OTA_v21.15_to_v21.16_delta.zip",
+  "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.16/XT2611_HyperOS4_OTA_v21.15_to_v21.16_delta.zip",
+  "changelog": "1. 切换摩托原厂快充温控表（38°C 起温和降档，解决 35°C 即被限流充电慢）；2. 补齐 batt_health SELinux 属性权限，彻底消除每秒审计刷屏耗电；3. 启用原生后台进程冻结（cached_apps_freezer）与 1.5s 静止降频平衡续航与高刷；4. 修复电池详情页「电芯上报 SOH」误读为容量比的问题。",
+  "payloadProperties": [
+    "FILE_HASH=AaTit/6bbPOu52CdPhOnd2f1jW7vEuI9YAalzAcgEBE=",
+    "FILE_SIZE=542165",
+    "METADATA_HASH=S90dbZX+7NudSwmbliHJkerSOi06xlkrTlhpR8AWnIs=",
+    "METADATA_SIZE=54795"
+  ]
 }
