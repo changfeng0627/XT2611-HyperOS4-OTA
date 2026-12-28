@@ -8,16 +8,16 @@
     "system_ext",
     "product"
   ],
-  "timestamp": 1798460504,
-  "size": 544105,
-  "sha256": "227cdf8997d29e050eacb617a8c586a7c035e1d050e5dab4664b342ed78ce204",
+  "timestamp": 1798461576,
+  "size": 620112,
+  "sha256": "eb45798127f2b8a51e51f337d307c819a86ac2a39abb3f926c7115786dde5add",
   "filename": "XT2611_HyperOS4_OTA_v21.15_to_v21.16_delta.zip",
   "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.16/XT2611_HyperOS4_OTA_v21.15_to_v21.16_delta.zip",
-  "changelog": "1. 切换摩托原厂快充温控表（38°C 起温和降档，解决 35°C 即被限流充电慢）；2. 补齐 batt_health SELinux 属性权限，彻底消除每秒审计刷屏耗电；3. 启用原生后台进程冻结（cached_apps_freezer）与 1.5s 静止降频平衡续航与高刷；4. 修复电池详情页「电芯上报 SOH」误读为容量比的问题。",
+  "changelog": "1. 切换摩托原厂快充温控表（38°C 起温和降档，解决 35°C 即被限流充电慢）；2. 补齐 batt_health SELinux 属性权限，彻底消除每秒审计刷屏耗电；3. 启用原生后台进程冻结（cached_apps_freezer）与 1.5s 静止降频平衡续航与高刷；4. 修复电池详情页「电芯上报 SOH」误读为容量比的问题；5. 系统更新页支持常驻查看当前版本更新日志。",
   "payloadProperties": [
-    "FILE_HASH=AaTit/6bbPOu52CdPhOnd2f1jW7vEuI9YAalzAcgEBE=",
-    "FILE_SIZE=542165",
-    "METADATA_HASH=S90dbZX+7NudSwmbliHJkerSOi06xlkrTlhpR8AWnIs=",
-    "METADATA_SIZE=54795"
+    "FILE_HASH=LEVUswjhkNRLxPViKLHGX/54htPBfMhbl3Bu2KxFSq0=",
+    "FILE_SIZE=618172",
+    "METADATA_HASH=WI3+lwpDk4Y5kKJsoY/h3MNVTVk4qOSNgk6D6YxVvX8=",
+    "METADATA_SIZE=54946"
   ]
 }
