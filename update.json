@@ -1,23 +1,23 @@
 {
   "version": "v21.18",
-  "versionCode": 2026122919,
+  "versionCode": 2026122920,
   "mode": "delta",
   "minVersion": "v21.17",
   "parts": [
     "product",
     "system_ext"
   ],
-  "timestamp": 1798544225,
-  "size": 316463,
-  "sha256": "2b220a63b13062fbac651cf3ac5eef9e3807f571ec11300d1d5e69849cef38e0",
+  "timestamp": 2508547171,
+  "size": 316450,
+  "sha256": "3feaa5a89e88cac0ce221ca60c259b56162f7cbf95af6c6bd65bbc182de33ef0",
   "filename": "XT2611_HyperOS4_OTA_v21.17_to_v21.18_delta.zip",
   "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.18/XT2611_HyperOS4_OTA_v21.17_to_v21.18_delta.zip",
   "changelog": "1. 修复有线 CarLife / CarWith 车联插线配对蓝牙后秒闪退问题（在 AvrTools 中补齐小米蓝牙设备类型查询接口 BluetoothDeviceTypeProvider，保留摩托原厂蓝牙稳定性并兼容车联商店后续更新）；\n2. 修复全新刷机或关闭过 USB 调试的用户点开「USB 调试」开关一闪即关的问题（去 10 秒警告拦截同步补齐原版安全中心写入 adb_enabled=1、关闭系统优化与 USB 调试安全设置属性逻辑）；\n3. 系统更新器（AvrTools v1.17）全面升级与二级页面风格统一：\n   · 新增防镜像 CDN 缓存参数、语义版本号比对与旧缓存节点自动跳过，彻底杜绝检查更新显示旧版日志；\n   · 新增跨版本多基线智能选路（v21.15 / v21.16 / v21.17 均可直跳 v21.18，不再报错误码 26/51）；\n   · 新增 HTTP 断点续传、下载异常自动切换镜像续传与预计剩余时间显示；\n   · 新增进入页面自动静默检查、历史版本更新日志列表、安装前系统体检（电量/空间/快照状态）与页内 OTA 诊断日志一键复制；\n   · 统一全部二级弹窗与开关为澎湃 OS 4 原生底部圆角面板与滑动开关风格。",
   "payloadProperties": [
-    "FILE_HASH=G3ZwgR09QBxXUHHm4x/IyzNGNPAewXtYrHIPtO33LQo=",
-    "FILE_SIZE=314523",
-    "METADATA_HASH=QJ6f4wtUbya/A4KFS/zsjX7Hv2zWvQs/1seyygRmZsI=",
-    "METADATA_SIZE=22965"
+    "FILE_HASH=CXrOJ571qDwnXNShmbr3LcHIiyxRaMECbwhAlgcZYJY=",
+    "FILE_SIZE=314510",
+    "METADATA_HASH=XZAAT2aQySRiUbdRHBzmmf9wpDy3AHzcGG3lfuS3XcQ=",
+    "METADATA_SIZE=22952"
   ],
   "deltas": {
     "v21.17": {
@@ -27,8 +27,8 @@
         "product",
         "system_ext"
       ],
-      "size": 316463,
-      "sha256": "2b220a63b13062fbac651cf3ac5eef9e3807f571ec11300d1d5e69849cef38e0",
+      "size": 316450,
+      "sha256": "3feaa5a89e88cac0ce221ca60c259b56162f7cbf95af6c6bd65bbc182de33ef0",
       "filename": "XT2611_HyperOS4_OTA_v21.17_to_v21.18_delta.zip",
       "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.18/XT2611_HyperOS4_OTA_v21.17_to_v21.18_delta.zip"
     },
@@ -40,8 +40,8 @@
         "system_ext",
         "vendor"
       ],
-      "size": 12720088,
-      "sha256": "f9c288eb0ef0e2a82e5f68388d87bce2695b6a9785205e810e3490bd10121e7d",
+      "size": 12720075,
+      "sha256": "ea49262f7f43549825ffdc02e90f9cdceab554ee30d39fdcb78e8df8b93af66f",
       "filename": "XT2611_HyperOS4_OTA_v21.16_to_v21.18_delta.zip",
       "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.18/XT2611_HyperOS4_OTA_v21.16_to_v21.18_delta.zip"
     },
@@ -53,8 +53,8 @@
         "system_ext",
         "vendor"
       ],
-      "size": 13134623,
-      "sha256": "8428b25d2752eb4e831795f93d9e125553fc1c9494cc1f2be4eed922cf27988a",
+      "size": 13134610,
+      "sha256": "deda101a340efdf4bcd4ad8387be96dd9d89f73183380c88ea82e1d33fc12205",
       "filename": "XT2611_HyperOS4_OTA_v21.15_to_v21.18_delta.zip",
       "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.18/XT2611_HyperOS4_OTA_v21.15_to_v21.18_delta.zip"
     }
