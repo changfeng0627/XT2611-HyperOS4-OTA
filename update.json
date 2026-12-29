@@ -7,16 +7,78 @@
     "product",
     "system_ext"
   ],
-  "timestamp": 1798543007,
-  "size": 178076,
-  "sha256": "e7fb88a08e14e6005927b7ebd2b2ea26b7f1cff0a98c450b4b2d20145af09325",
+  "timestamp": 1798544225,
+  "size": 316463,
+  "sha256": "2b220a63b13062fbac651cf3ac5eef9e3807f571ec11300d1d5e69849cef38e0",
   "filename": "XT2611_HyperOS4_OTA_v21.17_to_v21.18_delta.zip",
   "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.18/XT2611_HyperOS4_OTA_v21.17_to_v21.18_delta.zip",
-  "changelog": "1. 修复有线 CarLife / CarWith 车联插线配对蓝牙后秒闪退问题（在 AvrTools v1.16 中补齐小米蓝牙设备类型查询接口 BluetoothDeviceTypeProvider，保留摩托原厂蓝牙稳定性并兼容车联商店后续更新）；\n2. 修复全新刷机或关闭过 USB 调试的用户点开「USB 调试」开关一闪即关的问题（去 10 秒警告拦截同步补齐原版安全中心写入 adb_enabled=1、关闭系统优化与 USB 调试安全设置属性逻辑）。",
+  "changelog": "1. 修复有线 CarLife / CarWith 车联插线配对蓝牙后秒闪退问题（在 AvrTools 中补齐小米蓝牙设备类型查询接口 BluetoothDeviceTypeProvider，保留摩托原厂蓝牙稳定性并兼容车联商店后续更新）；\n2. 修复全新刷机或关闭过 USB 调试的用户点开「USB 调试」开关一闪即关的问题（去 10 秒警告拦截同步补齐原版安全中心写入 adb_enabled=1、关闭系统优化与 USB 调试安全设置属性逻辑）；\n3. 系统更新器（AvrTools v1.17）全面升级与二级页面风格统一：\n   · 新增防镜像 CDN 缓存参数、语义版本号比对与旧缓存节点自动跳过，彻底杜绝检查更新显示旧版日志；\n   · 新增跨版本多基线智能选路（v21.15 / v21.16 / v21.17 均可直跳 v21.18，不再报错误码 26/51）；\n   · 新增 HTTP 断点续传、下载异常自动切换镜像续传与预计剩余时间显示；\n   · 新增进入页面自动静默检查、历史版本更新日志列表、安装前系统体检（电量/空间/快照状态）与页内 OTA 诊断日志一键复制；\n   · 统一全部二级弹窗与开关为澎湃 OS 4 原生底部圆角面板与滑动开关风格。",
   "payloadProperties": [
-    "FILE_HASH=4FziFA1NfmZb/H/v45/IWYC59nC5+J16qyBwUgh2fx8=",
-    "FILE_SIZE=176136",
-    "METADATA_HASH=lLybZFxuIQqQ9wFGdt2aQfRxvO0BneHJel7oIToC+KE=",
-    "METADATA_SIZE=21214"
+    "FILE_HASH=G3ZwgR09QBxXUHHm4x/IyzNGNPAewXtYrHIPtO33LQo=",
+    "FILE_SIZE=314523",
+    "METADATA_HASH=QJ6f4wtUbya/A4KFS/zsjX7Hv2zWvQs/1seyygRmZsI=",
+    "METADATA_SIZE=22965"
+  ],
+  "deltas": {
+    "v21.17": {
+      "mode": "delta",
+      "minVersion": "v21.17",
+      "parts": [
+        "product",
+        "system_ext"
+      ],
+      "size": 316463,
+      "sha256": "2b220a63b13062fbac651cf3ac5eef9e3807f571ec11300d1d5e69849cef38e0",
+      "filename": "XT2611_HyperOS4_OTA_v21.17_to_v21.18_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.18/XT2611_HyperOS4_OTA_v21.17_to_v21.18_delta.zip"
+    },
+    "v21.16": {
+      "mode": "delta",
+      "minVersion": "v21.16",
+      "parts": [
+        "product",
+        "system_ext",
+        "vendor"
+      ],
+      "size": 12720088,
+      "sha256": "f9c288eb0ef0e2a82e5f68388d87bce2695b6a9785205e810e3490bd10121e7d",
+      "filename": "XT2611_HyperOS4_OTA_v21.16_to_v21.18_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.18/XT2611_HyperOS4_OTA_v21.16_to_v21.18_delta.zip"
+    },
+    "v21.15": {
+      "mode": "delta",
+      "minVersion": "v21.15",
+      "parts": [
+        "product",
+        "system_ext",
+        "vendor"
+      ],
+      "size": 13134623,
+      "sha256": "8428b25d2752eb4e831795f93d9e125553fc1c9494cc1f2be4eed922cf27988a",
+      "filename": "XT2611_HyperOS4_OTA_v21.15_to_v21.18_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.18/XT2611_HyperOS4_OTA_v21.15_to_v21.18_delta.zip"
+    }
+  },
+  "history": [
+    {
+      "version": "v21.18",
+      "date": "2026-12-29",
+      "changelog": "1. 修复有线 CarLife / CarWith 车联插线配对蓝牙后秒闪退问题（在 AvrTools 中补齐小米蓝牙设备类型查询接口 BluetoothDeviceTypeProvider，保留摩托原厂蓝牙稳定性并兼容车联商店后续更新）；\n2. 修复全新刷机或关闭过 USB 调试的用户点开「USB 调试」开关一闪即关的问题（去 10 秒警告拦截同步补齐原版安全中心写入 adb_enabled=1、关闭系统优化与 USB 调试安全设置属性逻辑）；\n3. 系统更新器（AvrTools v1.17）全面升级与二级页面风格统一：\n   · 新增防镜像 CDN 缓存参数、语义版本号比对与旧缓存节点自动跳过，彻底杜绝检查更新显示旧版日志；\n   · 新增跨版本多基线智能选路（v21.15 / v21.16 / v21.17 均可直跳 v21.18，不再报错误码 26/51）；\n   · 新增 HTTP 断点续传、下载异常自动切换镜像续传与预计剩余时间显示；\n   · 新增进入页面自动静默检查、历史版本更新日志列表、安装前系统体检（电量/空间/快照状态）与页内 OTA 诊断日志一键复制；\n   · 统一全部二级弹窗与开关为澎湃 OS 4 原生底部圆角面板与滑动开关风格。"
+    },
+    {
+      "version": "v21.17",
+      "date": "2026-12-29",
+      "changelog": "1. 修复电话铃声默认卡片（小米清新版/爵士版/电子版）无声问题（移除残缺 audio haptics_out 通路）；\n2. 修复多应用音量调节失效、按音量键左侧不弹蓝色小喇叭问题（恢复小米原版 platform 签名 MiSound.apk 找回悬浮窗权限，保留杜比设置入口）；\n3. 修复有线 CarLife / CarWith 车联反复断开问题（消除 vendor/system 双重 USB accessory 触发冲突）；\n4. 系统更新器（AvrTools v1.15）优化默认加速镜像并支持节点故障自动切换，修复重启合并快照后残留「立即重启生效」提示。"
+    },
+    {
+      "version": "v21.16",
+      "date": "2026-12-28",
+      "changelog": "1. 切换摩托原厂快充温控表（38°C 起温和降档，解决 35°C 即被限流充电慢）；\n2. 补齐 batt_health SELinux 属性权限，彻底消除每秒审计刷屏耗电；\n3. 启用原生后台进程冻结（cached_apps_freezer）与 1.5s 静止降频平衡续航与高刷；\n4. 修复电池详情页「电芯上报 SOH」误读为容量比的问题；\n5. 系统更新页支持常驻查看当前版本更新日志。"
+    },
+    {
+      "version": "v21.15",
+      "date": "2026-12-28",
+      "changelog": "1. 首发接入 XT2611-1 澎湃 OS 4 原生 Virtual A/B 在线/本地 OTA 系统更新器（支持多镜像并发测速、直连/代理切换与 Root 自动保留）；\n2. 集成系统增强与实用工具（去截图限制、去 10 秒等待、去蓝牙安全音量、去广告/反诈、刷新率锁定、侧滑返回热区扩展、电池真实信息详情、免 Root 查看已保存 WiFi 密码）。"
+    }
   ]
 }
