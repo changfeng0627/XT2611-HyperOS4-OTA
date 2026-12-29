@@ -8,16 +8,16 @@
     "system_ext",
     "vendor"
   ],
-  "timestamp": 1798519426,
-  "size": 12706772,
-  "sha256": "46734f2e97ef94f57ee85dc4b460ff567b3b24b305ffd48c4466f35a76b3eba2",
+  "timestamp": 1798520142,
+  "size": 12706824,
+  "sha256": "119b2612df830861852422cfc83d236b75d9c5531ae40b5f89f53cd72026aa3e",
   "filename": "XT2611_HyperOS4_OTA_v21.16_to_v21.17_delta.zip",
   "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.17/XT2611_HyperOS4_OTA_v21.16_to_v21.17_delta.zip",
-  "changelog": "1. 修复电话铃声默认卡片（小米清新版/爵士版/电子版）无声问题（移除残缺的 audio haptics_out 通路，恢复正常扬声器播放）；\n2. 修复多应用音量调节失效、按音量键左侧不弹蓝色小喇叭问题（恢复小米原版 platform 签名 MiSound.apk 找回悬浮窗权限，保留杜比设置入口）；\n3. 修复有线 CarLife / CarWith 车联反复断开问题（消除 vendor/system 双重 USB accessory 触发冲突）；\n4. 系统更新器（AvrTools v1.15）优化默认加速镜像并支持节点故障自动切换，补全错误码 51 中文提示并提升 OTA 防降级时间戳。",
+  "changelog": "1. 修复电话铃声默认卡片（小米清新版/爵士版/电子版）无声问题（移除残缺的 audio haptics_out 通路，恢复正常扬声器播放）；\n2. 修复多应用音量调节失效、按音量键左侧不弹蓝色小喇叭问题（恢复小米原版 platform 签名 MiSound.apk 找回悬浮窗权限，保留杜比设置入口）；\n3. 修复有线 CarLife / CarWith 车联反复断开问题（消除 vendor/system 双重 USB accessory 触发冲突）；\n4. 系统更新器（AvrTools v1.15）优化默认加速镜像并支持节点故障自动切换，修复重启合并快照后残留「立即重启生效」提示，补全错误码 51 中文提示并提升 OTA 防降级时间戳。",
   "payloadProperties": [
-    "FILE_HASH=t+TzbufojclUGELSr0g9Od7CWVeRxHiElsdozbbxwYM=",
-    "FILE_SIZE=12704830",
-    "METADATA_HASH=N9uqhQ82j3PH4OUHOdcrVLYneS/miTCHJ9hGXY9dzkg=",
+    "FILE_HASH=K6JPufS47AaaGt5kTQQ3ZpCGsN76eni6DAwgQCLPqaQ=",
+    "FILE_SIZE=12704882",
+    "METADATA_HASH=d5BWqoqKVjGy0oHmoXc1DWMl0jWX05ZiCbs/vN+4dW8=",
     "METADATA_SIZE=68476"
   ]
 }
