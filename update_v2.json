@@ -1,88 +1,109 @@
 {
-  "version": "v21.19",
-  "versionCode": 2026123009,
+  "version": "v21.20",
+  "versionCode": 2026123021,
   "mode": "delta",
-  "minVersion": "v21.18",
+  "minVersion": "v21.19",
   "parts": [
+    "system",
     "product",
     "system_ext"
   ],
-  "timestamp": 2508595705,
-  "size": 1189977,
-  "sha256": "be86a4192bbde5716cf87bee3a44927e69856872ab1772758c2263d991e0d68a",
-  "filename": "XT2611_HyperOS4_OTA_v21.18_to_v21.19_delta.zip",
-  "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.19/XT2611_HyperOS4_OTA_v21.18_to_v21.19_delta.zip",
-  "changelog": "1. 【重大防 9008 安全升级】全套刷机脚本（模式 1 与模式 4）强制 A/B 双槽同步刷入国行安卓 17 引导（bootloader.img），并新增独立《双槽引导补齐_OTA防砖工具》，彻底杜绝跨安卓大版本后 OTA 切槽变砖；\n2. 系统更新器（AvrTools v1.18）新增【双槽引导防 9008 硬件门禁】并切入安全通道 update_v2.json：Root 设备自动比对 xbl/abl/tz/hyp/tme_fw/uefi 7 个核心引导分区哈希，检测到双槽不一致直接硬锁定禁止安装；非 Root 设备自动记录双槽启动历史，未校验前需手输防呆口令确认；\n3. 根治游戏助手侧滑栏启动游戏不显示、游戏中途自行消失及游戏防误触（二次手势确认）失效问题：修复去反诈禁用 VirusScanJobService 导致安全中心后台初始化抛异常跳过启动 GameBoosterService / DockMonitorService / VideoToolBoxService 的根因（保持核心反诈/风控屏蔽不变），同时让扩展侧滑返回在游戏加速与横屏全屏场景自动退让，避免抢夺侧滑栏手势及跳过二次防误触；\n4. 修复小 R 角直屏状态栏左右内缩过大与纵向偏下问题（AvrSysUIOverlay v1.1 将小米 17 的 100px 超大 R 角留白优化为自适应 12dp，上下留白 6dp，时间与电量严格对齐桌面边缘与前摄挖孔中线）；\n5. 修复 Windows 刷机脚本 .bat 乱码与 echo 报错（全部转为纯正 GBK 编码 + CRLF，并通过 cmd.exe 实测）。",
+  "timestamp": 2508637193,
+  "size": 6501819,
+  "sha256": "4df5d89db03086bc230ac92fa5a1af0979bb8bb4377de80b4772dcece10dc001",
+  "filename": "XT2611_HyperOS4_OTA_v21.19_to_v21.20_delta.zip",
+  "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.20/XT2611_HyperOS4_OTA_v21.19_to_v21.20_delta.zip",
+  "changelog": "1. 【彻底重构屏幕亮度与自动亮度系统】修复 XT2611-1 京东方指数背光面板（panelBLExponent=1）在澎湃 OS 4 上叠加双重 Gamma 导致的亮度滑块前半段漆黑、末段骤亮问题：在系统 HWC 出口新增 AvrBacklightMapper，按摩托原厂 18 点标定曲线实现 0%–100% 平滑线性观感（3–1000 nit 手动 SDR，户外 ≥6000 lux 平滑激发 HBM 至 1850 nit）；\n2. 【根治关灯解锁瞬间刺眼】大幅柔化低光人脸补光三档亮度（120/180/240 nit → 45/65/90 nit），避免暗房解锁瞬间闪瞎眼再缓慢回落；\n3. 【校准自动亮度与清理小米多余传感器】以摩托原厂曲线替换底包 3500 nit 自动亮度表（低照度更柔和），并通过 Zygote 白名单路径 FrameworkExtResCustomizedRegionOverlay.apk 彻底关闭本机不存在的小米辅助光感 / AON / NonUI 与 3500 nit OPR 限亮，同时柔化暗房息屏（Doze）亮度；\n4. 【修复开机第 2 屏发暗】将系统开机默认亮度由 0.055854（约 5.5 nit）校准至 0.081081（150 nit / DBV 6597），与内核第 1 屏（~170 nit）衔接自然。",
   "payloadProperties": [
-    "FILE_HASH=kC3WRjureQUwtfwoHgjdJ/r4YBjwJXgNI+ozpapxCPU=",
-    "FILE_SIZE=1188036",
-    "METADATA_HASH=HPxMDjEfq7Nnl4w+jOVPLJ+PBBZJ9BfPg+i3LKmhc+0=",
-    "METADATA_SIZE=28254"
+    "FILE_HASH=ar4//poOCBdG7XG4l02AnZlPeuwVc8+jFbGmCw7Z9ds=",
+    "FILE_SIZE=6499878",
+    "METADATA_HASH=kPXFaWmhXgZBBf+OpCYbQOfNd0sLeZs1/ABxH1pKNHQ=",
+    "METADATA_SIZE=39356"
   ],
   "deltas": {
+    "v21.19": {
+      "mode": "delta",
+      "minVersion": "v21.19",
+      "parts": [
+        "system",
+        "product",
+        "system_ext"
+      ],
+      "size": 6501819,
+      "sha256": "4df5d89db03086bc230ac92fa5a1af0979bb8bb4377de80b4772dcece10dc001",
+      "filename": "XT2611_HyperOS4_OTA_v21.19_to_v21.20_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.20/XT2611_HyperOS4_OTA_v21.19_to_v21.20_delta.zip"
+    },
     "v21.18": {
       "mode": "delta",
       "minVersion": "v21.18",
       "parts": [
+        "system",
         "product",
         "system_ext"
       ],
-      "size": 1189977,
-      "sha256": "be86a4192bbde5716cf87bee3a44927e69856872ab1772758c2263d991e0d68a",
-      "filename": "XT2611_HyperOS4_OTA_v21.18_to_v21.19_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.19/XT2611_HyperOS4_OTA_v21.18_to_v21.19_delta.zip"
+      "size": 6821129,
+      "sha256": "510aff020df4ec87e55e04d634fa589129cf36c107d0f7d3b053d3da56f009b5",
+      "filename": "XT2611_HyperOS4_OTA_v21.18_to_v21.20_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.20/XT2611_HyperOS4_OTA_v21.18_to_v21.20_delta.zip"
     },
     "v21.17": {
       "mode": "delta",
       "minVersion": "v21.17",
       "parts": [
+        "system",
         "product",
         "system_ext"
       ],
-      "size": 1189977,
-      "sha256": "bbb666a1f246e8f790474a477c3276eef4c1c5fd314772e38cb002a429f09012",
-      "filename": "XT2611_HyperOS4_OTA_v21.17_to_v21.19_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.19/XT2611_HyperOS4_OTA_v21.17_to_v21.19_delta.zip"
+      "size": 6821129,
+      "sha256": "918dc91b2b20f920bcc330a5b2bf911ebad5d535401d8b96ed6d09131e125b73",
+      "filename": "XT2611_HyperOS4_OTA_v21.17_to_v21.20_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.20/XT2611_HyperOS4_OTA_v21.17_to_v21.20_delta.zip"
     },
     "v21.16": {
       "mode": "delta",
       "minVersion": "v21.16",
       "parts": [
+        "system",
         "product",
         "system_ext",
-        "vendor",
-        "system"
+        "vendor"
       ],
-      "size": 12731678,
-      "sha256": "948a8af55b4397773c6992cc43634d3727d12ecce30efdf342f14ae67b6f7ad3",
-      "filename": "XT2611_HyperOS4_OTA_v21.16_to_v21.19_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.19/XT2611_HyperOS4_OTA_v21.16_to_v21.19_delta.zip"
+      "size": 18200667,
+      "sha256": "5715d020f8685af1783342d1f1ea05472814be5d5a55d735a2583824ec078f22",
+      "filename": "XT2611_HyperOS4_OTA_v21.16_to_v21.20_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.20/XT2611_HyperOS4_OTA_v21.16_to_v21.20_delta.zip"
     },
     "v21.15": {
       "mode": "delta",
       "minVersion": "v21.15",
       "parts": [
+        "system",
         "product",
         "system_ext",
-        "vendor",
-        "system"
+        "vendor"
       ],
-      "size": 13146213,
-      "sha256": "821d8b29d1b77fde5378a03ab45f35e219cdc20b6d1f4c93dec38c0671f63832",
-      "filename": "XT2611_HyperOS4_OTA_v21.15_to_v21.19_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.19/XT2611_HyperOS4_OTA_v21.15_to_v21.19_delta.zip"
+      "size": 18615202,
+      "sha256": "f2e1acb1f669eed9dcc2f233941fc38b2c946516718050bc1854141ebfa5604b",
+      "filename": "XT2611_HyperOS4_OTA_v21.15_to_v21.20_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.20/XT2611_HyperOS4_OTA_v21.15_to_v21.20_delta.zip"
     }
   },
   "history": [
     {
+      "version": "v21.20",
+      "date": "2026-12-30",
+      "changelog": "1. 【彻底重构屏幕亮度与自动亮度系统】修复 XT2611-1 京东方指数背光面板（panelBLExponent=1）在澎湃 OS 4 上叠加双重 Gamma 导致的亮度滑块前半段漆黑、末段骤亮问题：在系统 HWC 出口新增 AvrBacklightMapper，按摩托原厂 18 点标定曲线实现 0%–100% 平滑线性观感（3–1000 nit 手动 SDR，户外 ≥6000 lux 平滑激发 HBM 至 1850 nit）；\n2. 【根治关灯解锁瞬间刺眼】大幅柔化低光人脸补光三档亮度（120/180/240 nit → 45/65/90 nit），避免暗房解锁瞬间闪瞎眼再缓慢回落；\n3. 【校准自动亮度与清理小米多余传感器】以摩托原厂曲线替换底包 3500 nit 自动亮度表（低照度更柔和），并通过 Zygote 白名单路径 FrameworkExtResCustomizedRegionOverlay.apk 彻底关闭本机不存在的小米辅助光感 / AON / NonUI 与 3500 nit OPR 限亮，同时柔化暗房息屏（Doze）亮度；\n4. 【修复开机第 2 屏发暗】将系统开机默认亮度由 0.055854（约 5.5 nit）校准至 0.081081（150 nit / DBV 6597），与内核第 1 屏（~170 nit）衔接自然。"
+    },
+    {
       "version": "v21.19",
       "date": "2026-12-30",
-      "changelog": "1. 【重大防 9008 安全升级】全套刷机脚本（模式 1 与模式 4）强制 A/B 双槽同步刷入国行安卓 17 引导（bootloader.img），并新增独立《双槽引导补齐_OTA防砖工具》，彻底杜绝跨安卓大版本后 OTA 切槽变砖；\n2. 系统更新器（AvrTools v1.18）新增【双槽引导防 9008 硬件门禁】并切入安全通道 update_v2.json：Root 设备自动比对 xbl/abl/tz/hyp/tme_fw/uefi 7 个核心引导分区哈希，检测到双槽不一致直接硬锁定禁止安装；非 Root 设备自动记录双槽启动历史，未校验前需手输防呆口令确认；\n3. 根治游戏助手侧滑栏启动游戏不显示、游戏中途自行消失及游戏防误触（二次手势确认）失效问题：修复去反诈禁用 VirusScanJobService 导致安全中心后台初始化抛异常跳过启动 GameBoosterService / DockMonitorService / VideoToolBoxService 的根因（保持核心反诈/风控屏蔽不变），同时让扩展侧滑返回在游戏加速与横屏全屏场景自动退让，避免抢夺侧滑栏手势及跳过二次防误触；\n4. 修复小 R 角直屏状态栏左右内缩过大与纵向偏下问题（AvrSysUIOverlay v1.1 将小米 17 的 100px 超大 R 角留白优化为自适应 12dp，上下留白 6dp，时间与电量严格对齐桌面边缘与前摄挖孔中线）；\n5. 修复 Windows 刷机脚本 .bat 乱码与 echo 报错（全部转为纯正 GBK 编码 + CRLF，并通过 cmd.exe 实测）。"
+      "changelog": "1. 【重大防 9008 安全升级】全套刷机脚本（模式 1 与模式 4）强制 A/B 双槽同步刷入国行安卓 17 引导（bootloader.img），并新增独立《双槽引导补齐_OTA防砖工具》，彻底杜绝跨安卓大版本后 OTA 切槽变砖；\n2. 系统更新器（AvrTools v1.18）新增【双槽引导防 9008 硬件门禁】并切入安全通道 update_v2.json；\n3. 根治游戏助手侧滑栏启动游戏不显示、游戏中途自行消失及游戏防误触失效问题；\n4. 修复小 R 角直屏状态栏左右内缩过大与纵向偏下问题（AvrSysUIOverlay v1.1）；\n5. 修复 Windows 刷机脚本 .bat 乱码与 echo 报错。"
     },
     {
       "version": "v21.18",
       "date": "2026-12-29",
-      "changelog": "1. 根治有线 CarLife / CarWith 插线配对蓝牙秒闪退（补齐 BluetoothDeviceTypeProvider，已实车验证解决）；\n2. 根治全新刷机/重开开发者选项「USB 调试」一闪即关问题；\n3. 系统更新器（AvrTools v1.17）全面升级：防镜像 CDN 缓存、多基线跨版本选路、HTTP 断点续传与自动切镜、自动静默检查与历史日志、安装前体检、页内诊断日志一键复制，统一全部二级弹窗与开关为澎湃 OS 4 原生风格。"
+      "changelog": "1. 根治有线 CarLife / CarWith 插线配对蓝牙秒闪退；\n2. 根治全新刷机/重开开发者选项「USB 调试」一闪即关问题；\n3. 系统更新器（AvrTools v1.17）全面升级与二级页面风格统一。"
     },
     {
       "version": "v21.17",
