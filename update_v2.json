@@ -1,26 +1,37 @@
 {
-  "version": "v21.21",
-  "versionCode": 2026123116,
+  "version": "v21.22",
+  "versionCode": 2027010100,
   "mode": "delta",
-  "minVersion": "v21.20",
+  "minVersion": "v21.21",
   "parts": [
-    "system",
     "product",
     "system_ext"
   ],
-  "timestamp": 2508705019,
-  "size": 10937130,
-  "sha256": "63e2b1f180914781e87fe072e6c21d4c66e8c182eb5d26233dfda2393bf733a2",
-  "filename": "XT2611_HyperOS4_OTA_v21.20_to_v21.21_delta.zip",
-  "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.21/XT2611_HyperOS4_OTA_v21.20_to_v21.21_delta.zip",
-  "changelog": "1. 【修复自定义刷新率 120/90/60Hz 回弹 144Hz】补齐 system_ext_property_contexts 中 ro.vendor.fps. 与 ro.vendor.mi_sf. 的 SELinux 只读权限，解决设置与 MISettings 无法读取 ro.vendor.fps.switch.default=true 导致返回即回弹 144Hz 的问题；\n2. 【息屏显示（AOD）升级真硬件 1Hz LTPO】新增 AvrDoze1HzHelper，进入息屏（DOZE / DOZE_SUSPEND）自动切换至京东方 ili97701A 原厂 1Hz DDIC 自刷新模式（group=16），亮屏即刻恢复原刷新率，并同步校准息屏刷新率显示为 1Hz；\n3. 【启用摩托原厂硬件防闪烁（DC 调光）】隐藏本机无硬件支持的空壳「自适应刷新率 Pro」，开放澎湃原生「防闪烁模式」并由 AvrHyperBridge 实时直通摩托 IDisplayPanel.setDcMode（不锁 60Hz）；\n4. 【新增屏幕极暗（Extra Dim）与暗室亮度柔化】将原生屏幕极暗强度范围扩展至 10%–95%（关灯最低亮度可由硬件 3 nit 进一步压暗至约 0.3 nit），并在控制中心新增「极暗」快捷开关（单击开关、长按调强度滑条）及设置/增强工具入口，同时柔化 0–40 lux 暗室自动亮度曲线。",
+  "timestamp": 2508735313,
+  "size": 1268740,
+  "sha256": "78c739005e96fd8b45723853f1121aa05cba8a9374214ec4fc3b4468a5804ab2",
+  "filename": "XT2611_HyperOS4_OTA_v21.21_to_v21.22_delta.zip",
+  "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.21_to_v21.22_delta.zip",
+  "changelog": "1. 【修复双 Wi-Fi 并发加速（STA+STA / STA+AP）】启用 WCN7750 双 STA 并发接口组合（idx=4）并补齐 hal_wifi_server 只读属性 SELinux 权限与 DBS 覆盖层配置，支持 2.4G + 5G 双 Wi-Fi 同时在线与热点并发；\n2. 【新增屏幕显示比例 (DPI) 实时切换】提供 5 档逻辑宽度（363dp 默认 / 392dp 轻度紧凑 / 411dp 大屏标准推荐 / 443dp 原厂精细 520dpi / 480dp 极致紧凑），点选实时生效、重启自动保持，且 2K / FHD+ 切换时自动等比适配；\n3. 【系统实用工具直接集成至原生设置对应页面】通过无侵入静态 RRO 覆盖层（零重签原厂系统应用）将增强入口自然挂载至对应设置项：\n   · 设置 → 显示与亮度：屏幕极暗（亮度分组下）、刷新率强制锁定（刷新率下）、屏幕显示比例 DPI（屏幕分辨率下）\n   · 设置 → 省电与电池 → 右上角设置：电池真实信息详情\n   · 设置 → 通知与状态栏：通知历史日志\n   · 设置 → 更多设置 → 快捷手势：侧滑返回热区扩展\n   · 设置 → 更多连接：查看已保存 WiFi 密码。",
   "payloadProperties": [
-    "FILE_HASH=5YwZJNar9wPkfC0I5nYBve69UHndI+fIEReVVzsaa0k=",
-    "FILE_SIZE=10935188",
-    "METADATA_HASH=2o2xST0NeQTW0vmhvR2jKVfXZ95hTOluU/dPF1DpDck=",
-    "METADATA_SIZE=33122"
+    "FILE_HASH=pLyw7KLgRje9PcYTy/YktoNRo+iGMHEusswTW3qMnOk=",
+    "FILE_SIZE=1266799",
+    "METADATA_HASH=eNuJtUaE1DDZSt7geG1HcX5aENulB1YQQiRmsMtcejI=",
+    "METADATA_SIZE=29653"
   ],
   "deltas": {
+    "v21.21": {
+      "mode": "delta",
+      "minVersion": "v21.21",
+      "parts": [
+        "product",
+        "system_ext"
+      ],
+      "size": 1268740,
+      "sha256": "78c739005e96fd8b45723853f1121aa05cba8a9374214ec4fc3b4468a5804ab2",
+      "filename": "XT2611_HyperOS4_OTA_v21.21_to_v21.22_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.21_to_v21.22_delta.zip"
+    },
     "v21.20": {
       "mode": "delta",
       "minVersion": "v21.20",
@@ -29,10 +40,10 @@
         "product",
         "system_ext"
       ],
-      "size": 10937130,
-      "sha256": "63e2b1f180914781e87fe072e6c21d4c66e8c182eb5d26233dfda2393bf733a2",
-      "filename": "XT2611_HyperOS4_OTA_v21.20_to_v21.21_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.21/XT2611_HyperOS4_OTA_v21.20_to_v21.21_delta.zip"
+      "size": 11871859,
+      "sha256": "5313123c8e9306d50b47895e0fe730cc89fe1babc8d78c809b4722da863284c8",
+      "filename": "XT2611_HyperOS4_OTA_v21.20_to_v21.22_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.20_to_v21.22_delta.zip"
     },
     "v21.19": {
       "mode": "delta",
@@ -42,10 +53,10 @@
         "product",
         "system_ext"
       ],
-      "size": 11761392,
-      "sha256": "6ea07f5cf248e004b32028ab79c54d6a4013e6eed2c33a88dd5d876a75051ff9",
-      "filename": "XT2611_HyperOS4_OTA_v21.19_to_v21.21_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.21/XT2611_HyperOS4_OTA_v21.19_to_v21.21_delta.zip"
+      "size": 11814633,
+      "sha256": "1f4e90900c0bbe6fb4f6e0cbefd9c828b30393c9bcaee49037bf926c9402f730",
+      "filename": "XT2611_HyperOS4_OTA_v21.19_to_v21.22_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.19_to_v21.22_delta.zip"
     },
     "v21.18": {
       "mode": "delta",
@@ -55,10 +66,10 @@
         "product",
         "system_ext"
       ],
-      "size": 11783910,
-      "sha256": "a3151b2b3a0cd504f4d4eab9ab483a4d577d13ad4595bb1e3b9d382dfa903478",
-      "filename": "XT2611_HyperOS4_OTA_v21.18_to_v21.21_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.21/XT2611_HyperOS4_OTA_v21.18_to_v21.21_delta.zip"
+      "size": 11814633,
+      "sha256": "8dcc6c4187b6ff81afa5c02a6b0e51cd5eb3c6ff7f28be1d55aba7aff6a89227",
+      "filename": "XT2611_HyperOS4_OTA_v21.18_to_v21.22_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.18_to_v21.22_delta.zip"
     },
     "v21.17": {
       "mode": "delta",
@@ -68,10 +79,10 @@
         "product",
         "system_ext"
       ],
-      "size": 11783910,
-      "sha256": "d9cd16936555cdf3bcc5a8c68637ea21ef11c9e687e09cde138e13ce9ef46062",
-      "filename": "XT2611_HyperOS4_OTA_v21.17_to_v21.21_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.21/XT2611_HyperOS4_OTA_v21.17_to_v21.21_delta.zip"
+      "size": 11814633,
+      "sha256": "f71063f503cda281fcfef7e308ccbd40d39257fba975e155c8bd685840f6d1dd",
+      "filename": "XT2611_HyperOS4_OTA_v21.17_to_v21.22_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.17_to_v21.22_delta.zip"
     },
     "v21.16": {
       "mode": "delta",
@@ -82,10 +93,10 @@
         "system_ext",
         "vendor"
       ],
-      "size": 23159463,
-      "sha256": "fe7542a19fce8b392046793c60121ba1ab1b5d20435fbcef720f66bebd4b90ab",
-      "filename": "XT2611_HyperOS4_OTA_v21.16_to_v21.21_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.21/XT2611_HyperOS4_OTA_v21.16_to_v21.21_delta.zip"
+      "size": 23182824,
+      "sha256": "65697eda42fb7c5cd3dce6dcf9e22ba08d4750d1a7ac1435d1280944e6f536e6",
+      "filename": "XT2611_HyperOS4_OTA_v21.16_to_v21.22_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.16_to_v21.22_delta.zip"
     },
     "v21.15": {
       "mode": "delta",
@@ -96,13 +107,18 @@
         "system_ext",
         "vendor"
       ],
-      "size": 23567858,
-      "sha256": "588b04e5cea4313415c3c95a61d2d8cba5a0ce8e02b02e3ce1413ad06da6eab5",
-      "filename": "XT2611_HyperOS4_OTA_v21.15_to_v21.21_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.21/XT2611_HyperOS4_OTA_v21.15_to_v21.21_delta.zip"
+      "size": 23589651,
+      "sha256": "9b492287dc7114ccd788b9535f34a09130649545995ec9eb2e58f31cf2886809",
+      "filename": "XT2611_HyperOS4_OTA_v21.15_to_v21.22_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.15_to_v21.22_delta.zip"
     }
   },
   "history": [
+    {
+      "version": "v21.22",
+      "date": "2027-01-01",
+      "changelog": "1. 【修复双 Wi-Fi 并发加速（STA+STA / STA+AP）】启用 WCN7750 双 STA 并发接口组合（idx=4）并补齐 hal_wifi_server 只读属性 SELinux 权限与 DBS 覆盖层配置，支持 2.4G + 5G 双 Wi-Fi 同时在线与热点并发；\n2. 【新增屏幕显示比例 (DPI) 实时切换】提供 5 档逻辑宽度（363dp 默认 / 392dp 轻度紧凑 / 411dp 大屏标准推荐 / 443dp 原厂精细 520dpi / 480dp 极致紧凑），点选实时生效、重启自动保持，且 2K / FHD+ 切换时自动等比适配；\n3. 【系统实用工具直接集成至原生设置对应页面】通过无侵入静态 RRO 覆盖层（零重签原厂系统应用）将增强入口自然挂载至对应设置项：\n   · 设置 → 显示与亮度：屏幕极暗（亮度分组下）、刷新率强制锁定（刷新率下）、屏幕显示比例 DPI（屏幕分辨率下）\n   · 设置 → 省电与电池 → 右上角设置：电池真实信息详情\n   · 设置 → 通知与状态栏：通知历史日志\n   · 设置 → 更多设置 → 快捷手势：侧滑返回热区扩展\n   · 设置 → 更多连接：查看已保存 WiFi 密码。"
+    },
     {
       "version": "v21.21",
       "date": "2026-12-31",
