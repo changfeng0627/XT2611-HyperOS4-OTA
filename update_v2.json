@@ -1,25 +1,37 @@
 {
-  "version": "v21.22",
-  "versionCode": 2027010100,
+  "version": "v21.23",
+  "versionCode": 2027010215,
   "mode": "delta",
-  "minVersion": "v21.21",
+  "minVersion": "v21.22",
   "parts": [
     "product",
     "system_ext"
   ],
-  "timestamp": 2508735313,
-  "size": 1268740,
-  "sha256": "78c739005e96fd8b45723853f1121aa05cba8a9374214ec4fc3b4468a5804ab2",
-  "filename": "XT2611_HyperOS4_OTA_v21.21_to_v21.22_delta.zip",
-  "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.21_to_v21.22_delta.zip",
-  "changelog": "1. 【修复双 Wi-Fi 并发加速（STA+STA / STA+AP）】启用 WCN7750 双 STA 并发接口组合（idx=4）并补齐 hal_wifi_server 只读属性 SELinux 权限与 DBS 覆盖层配置，支持 2.4G + 5G 双 Wi-Fi 同时在线与热点并发；\n2. 【新增屏幕显示比例 (DPI) 实时切换】提供 5 档逻辑宽度（363dp 默认 / 392dp 轻度紧凑 / 411dp 大屏标准推荐 / 443dp 原厂精细 520dpi / 480dp 极致紧凑），点选实时生效、重启自动保持，且 2K / FHD+ 切换时自动等比适配；\n3. 【系统实用工具直接集成至原生设置对应页面】通过无侵入静态 RRO 覆盖层（零重签原厂系统应用）将增强入口自然挂载至对应设置项：\n   · 设置 → 显示与亮度：屏幕极暗（亮度分组下）、刷新率强制锁定（刷新率下）、屏幕显示比例 DPI（屏幕分辨率下）\n   · 设置 → 省电与电池 → 右上角设置：电池真实信息详情\n   · 设置 → 通知与状态栏：通知历史日志\n   · 设置 → 更多设置 → 快捷手势：侧滑返回热区扩展\n   · 设置 → 更多连接：查看已保存 WiFi 密码。",
+  "timestamp": 2508875307,
+  "size": 159062348,
+  "sha256": "e12c6f9dcae8aab17303e64e390be57aadd7e216975ad11c47bba926ccba7eea",
+  "filename": "XT2611_HyperOS4_OTA_v21.22_to_v21.23_delta.zip",
+  "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.23/XT2611_HyperOS4_OTA_v21.22_to_v21.23_delta.zip",
+  "changelog": "1. 【完整移植联想拯救者 Y70 新一代原厂游戏助手】内置拯救者游戏助手（GameAssistant）、拯救者领域（LegionZone）、战术辅助（LegionTeAssistant）、AI 预启（MotoAppForecast）及专属兼容库与系统属性，支持在「设置」主页面一级入口（游戏助手）随时在【澎湃原生游戏加速 / 联想拯救者游戏助手 / 停用全部】之间一键互斥切换；\n2. 【彻底互斥零冲突 & 权限自动托管】切换至联想模式时自动停用澎湃游戏加速与游戏侧边栏服务（GameBooster / DockWindowManager / DockMonitor / FreeformWindow / Beauty / FrameRateData），并自动持久授予悬浮窗、通知读取、勿扰、使用情况、录音及后台保活权限，切回澎湃模式时自动恢复；\n3. 【全链路打通原生游戏识别、列表管理与硬件级实时 FPS】新增系统级 avr_game_hub / zuimode 服务与完整 IZuiModeService 接口，支持游戏列表自由添加/移除与重启持久化、前台游戏进出监听与侧滑栏不抢手势，并通过高通 DRM 硬件节点（measured_fps）为监控悬浮窗提供零开销实时帧率读数；\n4. 【原厂能力完整桥接】内置亮度信息（BrightnessInfoProvider）、游戏刷新率切换（60/90/120/144Hz）、温控与旁路充电桥接，补齐原厂连麦录屏与快充特性位，修复游戏助手设置预览视频闪退。",
   "payloadProperties": [
-    "FILE_HASH=pLyw7KLgRje9PcYTy/YktoNRo+iGMHEusswTW3qMnOk=",
-    "FILE_SIZE=1266799",
-    "METADATA_HASH=eNuJtUaE1DDZSt7geG1HcX5aENulB1YQQiRmsMtcejI=",
-    "METADATA_SIZE=29653"
+    "FILE_HASH=sg+B1eGO7W+Z+gHsapn7WNLwEL8f9T9RJqgLwm45gf8=",
+    "FILE_SIZE=159060405",
+    "METADATA_HASH=x0xUfUNCM7XxSB6HeHVL+MfmTfXBU/vK/BcoDjLBNYU=",
+    "METADATA_SIZE=48343"
   ],
   "deltas": {
+    "v21.22": {
+      "mode": "delta",
+      "minVersion": "v21.22",
+      "parts": [
+        "product",
+        "system_ext"
+      ],
+      "size": 159062348,
+      "sha256": "e12c6f9dcae8aab17303e64e390be57aadd7e216975ad11c47bba926ccba7eea",
+      "filename": "XT2611_HyperOS4_OTA_v21.22_to_v21.23_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.23/XT2611_HyperOS4_OTA_v21.22_to_v21.23_delta.zip"
+    },
     "v21.21": {
       "mode": "delta",
       "minVersion": "v21.21",
@@ -27,10 +39,10 @@
         "product",
         "system_ext"
       ],
-      "size": 1268740,
-      "sha256": "78c739005e96fd8b45723853f1121aa05cba8a9374214ec4fc3b4468a5804ab2",
-      "filename": "XT2611_HyperOS4_OTA_v21.21_to_v21.22_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.21_to_v21.22_delta.zip"
+      "size": 159071651,
+      "sha256": "eeadd4d0432e9237a569d2b83dd593f4a02d44d26c8dcb6e84b480e02977bf7d",
+      "filename": "XT2611_HyperOS4_OTA_v21.21_to_v21.23_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.23/XT2611_HyperOS4_OTA_v21.21_to_v21.23_delta.zip"
     },
     "v21.20": {
       "mode": "delta",
@@ -40,10 +52,10 @@
         "product",
         "system_ext"
       ],
-      "size": 11871859,
-      "sha256": "5313123c8e9306d50b47895e0fe730cc89fe1babc8d78c809b4722da863284c8",
-      "filename": "XT2611_HyperOS4_OTA_v21.20_to_v21.22_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.20_to_v21.22_delta.zip"
+      "size": 169289445,
+      "sha256": "7e680b5b6b0fdaebb8e7508d5d2e0f01a57a96d5adf27d196b94bcaf9ed6db3d",
+      "filename": "XT2611_HyperOS4_OTA_v21.20_to_v21.23_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.23/XT2611_HyperOS4_OTA_v21.20_to_v21.23_delta.zip"
     },
     "v21.19": {
       "mode": "delta",
@@ -53,10 +65,10 @@
         "product",
         "system_ext"
       ],
-      "size": 11814633,
-      "sha256": "1f4e90900c0bbe6fb4f6e0cbefd9c828b30393c9bcaee49037bf926c9402f730",
-      "filename": "XT2611_HyperOS4_OTA_v21.19_to_v21.22_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.19_to_v21.22_delta.zip"
+      "size": 169115167,
+      "sha256": "3a246eb4aed968e8e2fd819f07ff8c898e7d355dec2ced320407f5a7eb432963",
+      "filename": "XT2611_HyperOS4_OTA_v21.19_to_v21.23_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.23/XT2611_HyperOS4_OTA_v21.19_to_v21.23_delta.zip"
     },
     "v21.18": {
       "mode": "delta",
@@ -66,10 +78,10 @@
         "product",
         "system_ext"
       ],
-      "size": 11814633,
-      "sha256": "8dcc6c4187b6ff81afa5c02a6b0e51cd5eb3c6ff7f28be1d55aba7aff6a89227",
-      "filename": "XT2611_HyperOS4_OTA_v21.18_to_v21.22_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.18_to_v21.22_delta.zip"
+      "size": 169115167,
+      "sha256": "c676ea9f5d50af348c52f05b770f12470d6265d828b876c9e41beeb082a36e54",
+      "filename": "XT2611_HyperOS4_OTA_v21.18_to_v21.23_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.23/XT2611_HyperOS4_OTA_v21.18_to_v21.23_delta.zip"
     },
     "v21.17": {
       "mode": "delta",
@@ -79,10 +91,10 @@
         "product",
         "system_ext"
       ],
-      "size": 11814633,
-      "sha256": "f71063f503cda281fcfef7e308ccbd40d39257fba975e155c8bd685840f6d1dd",
-      "filename": "XT2611_HyperOS4_OTA_v21.17_to_v21.22_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.17_to_v21.22_delta.zip"
+      "size": 169115167,
+      "sha256": "5fb5152676ab9329500c5875e8443383379c7bc9ce39715db1ba89524ce7f1c6",
+      "filename": "XT2611_HyperOS4_OTA_v21.17_to_v21.23_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.23/XT2611_HyperOS4_OTA_v21.17_to_v21.23_delta.zip"
     },
     "v21.16": {
       "mode": "delta",
@@ -93,10 +105,10 @@
         "system_ext",
         "vendor"
       ],
-      "size": 23182824,
-      "sha256": "65697eda42fb7c5cd3dce6dcf9e22ba08d4750d1a7ac1435d1280944e6f536e6",
-      "filename": "XT2611_HyperOS4_OTA_v21.16_to_v21.22_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.16_to_v21.22_delta.zip"
+      "size": 178885723,
+      "sha256": "feed95e91e7e1769c99e12f3ae5fc85f8e2756ba73e65430b67848b1565b3e4a",
+      "filename": "XT2611_HyperOS4_OTA_v21.16_to_v21.23_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.23/XT2611_HyperOS4_OTA_v21.16_to_v21.23_delta.zip"
     },
     "v21.15": {
       "mode": "delta",
@@ -107,13 +119,18 @@
         "system_ext",
         "vendor"
       ],
-      "size": 23589651,
-      "sha256": "9b492287dc7114ccd788b9535f34a09130649545995ec9eb2e58f31cf2886809",
-      "filename": "XT2611_HyperOS4_OTA_v21.15_to_v21.22_delta.zip",
-      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.22/XT2611_HyperOS4_OTA_v21.15_to_v21.22_delta.zip"
+      "size": 179292550,
+      "sha256": "8a5091ef5f3c5111236c893c120ad3c0427091f3fac9f36b2f562ecac7d654fc",
+      "filename": "XT2611_HyperOS4_OTA_v21.15_to_v21.23_delta.zip",
+      "url": "https://github.com/changfeng0627/XT2611-HyperOS4-OTA/releases/download/v21.23/XT2611_HyperOS4_OTA_v21.15_to_v21.23_delta.zip"
     }
   },
   "history": [
+    {
+      "version": "v21.23",
+      "date": "2027-01-02",
+      "changelog": "1. 【完整移植联想拯救者 Y70 新一代原厂游戏助手】内置拯救者游戏助手（GameAssistant）、拯救者领域（LegionZone）、战术辅助（LegionTeAssistant）、AI 预启（MotoAppForecast）及专属兼容库与系统属性，支持在「设置」主页面一级入口（游戏助手）随时在【澎湃原生游戏加速 / 联想拯救者游戏助手 / 停用全部】之间一键互斥切换；\n2. 【彻底互斥零冲突 & 权限自动托管】切换至联想模式时自动停用澎湃游戏加速与游戏侧边栏服务（GameBooster / DockWindowManager / DockMonitor / FreeformWindow / Beauty / FrameRateData），并自动持久授予悬浮窗、通知读取、勿扰、使用情况、录音及后台保活权限，切回澎湃模式时自动恢复；\n3. 【全链路打通原生游戏识别、列表管理与硬件级实时 FPS】新增系统级 avr_game_hub / zuimode 服务与完整 IZuiModeService 接口，支持游戏列表自由添加/移除与重启持久化、前台游戏进出监听与侧滑栏不抢手势，并通过高通 DRM 硬件节点（measured_fps）为监控悬浮窗提供零开销实时帧率读数；\n4. 【原厂能力完整桥接】内置亮度信息（BrightnessInfoProvider）、游戏刷新率切换（60/90/120/144Hz）、温控与旁路充电桥接，补齐原厂连麦录屏与快充特性位，修复游戏助手设置预览视频闪退。"
+    },
     {
       "version": "v21.22",
       "date": "2027-01-01",
